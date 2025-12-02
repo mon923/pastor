@@ -1,0 +1,58 @@
+// Define color themes
+const colorThemes = [
+    {
+        primary: "#4CAF50",
+        secondary: "#2E7D32",
+        background: "#f6f9f3",
+        text: "#333"
+    },
+    {
+        primary: "#FF7043",
+        secondary: "#BF360C",
+        background: "#FFF3E0",
+        text: "#333"
+    },
+    {
+        primary: "#29B6F6",
+        secondary: "#0288D1",
+        background: "#E1F5FE",
+        text: "#333"
+    },
+    {
+        primary: "#AB47BC",
+        secondary: "#6A1B9A",
+        background: "#F3E5F5",
+        text: "#333"
+    }
+];
+
+let currentTheme = 0; // Track the current theme index
+
+// Function to apply a theme
+function changeTheme() {
+    const theme = colorThemes[currentTheme];
+
+    // Update CSS variables
+    document.documentElement.style.setProperty('--primary-color', theme.primary);
+    document.documentElement.style.setProperty('--secondary-color', theme.secondary);
+    document.documentElement.style.setProperty('--background-color', theme.background);
+    document.documentElement.style.setProperty('--text-color', theme.text);
+
+    // Update index for next theme
+    currentTheme++;
+    if (currentTheme >= colorThemes.length) currentTheme = 0;
+}
+
+// Automatically change theme every 5 seconds
+setInterval(changeTheme, 5000);
+
+// Apply initial theme immediately
+changeTheme();
+
+// Optional: Manual theme switch button
+const button = document.getElementById('manual-theme');
+if (button) {
+    button.addEventListener('click', changeTheme);
+}
+
+

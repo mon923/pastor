@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Color Theme Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>Theme Switcher Demo</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cards">Cards</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <button id="manual-theme">Change Theme</button>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Dynamic Themes</h2>
+        <p>Watch this page change its colors every few seconds!</p>
+        <div class="hero-buttons">
+            <button>Learn More</button>
+            <button>Get Started</button>
+        </div>
+    </section>
+
+    <section id="cards" class="cards-container">
+        <div class="card">
+            <h3>Card One</h3>
+            <p>This card inherits the current theme and updates dynamically.</p>
+        </div>
+        <div class="card">
+            <h3>Card Two</h3>
+            <p>Multiple cards can easily adopt the same CSS variables.</p>
+        </div>
+        <div class="card">
+            <h3>Card Three</h3>
+            <p>Use these cards to display content in a beautiful, themed way.</p>
+        </div>
+        <div class="card">
+            <h3>Card Four</h3>
+            <p>Animations and transitions make the theme changes smooth.</p>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About This Project</h2>
+        <p>This project demonstrates the power of CSS variables and JavaScript for dynamic theming. By changing CSS variables dynamically, you can create responsive, beautiful, and interactive web designs.</p>
+        <ul>
+            <li>Automatic theme switching</li>
+            <li>Smooth color transitions</li>
+            <li>Reusable CSS variables</li>
+            <li>Manual theme switching</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Dynamic Theme Demo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
